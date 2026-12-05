@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026년 과학의 세 장면 | 해설 논문</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="목차">
+  <a href="#abstract"><i class="fa-solid fa-file-lines"></i> 초록</a>
+  <a href="#intro"><i class="fa-solid fa-compass"></i> 서론</a>
+  <a href="#crispr"><i class="fa-solid fa-dna"></i> 유전자 가위</a>
+  <a href="#vaccine"><i class="fa-solid fa-syringe"></i> 백신</a>
+  <a href="#moon"><i class="fa-solid fa-rocket"></i> 달 탐사</a>
+  <a href="#conclusion"><i class="fa-solid fa-flag-checkered"></i> 결론</a>
+  <a href="#refs"><i class="fa-solid fa-book"></i> 참고문헌</a>
+</nav>
+
+<header class="hero">
+  <p class="kicker"><i class="fa-solid fa-flask"></i> 해설 논문 (Review for General Readers)</p>
+  <h1>2026년 과학의 세 장면:<br>표적 세포 제거, mRNA 독감 백신, 유인 달 비행</h1>
+  <p class="meta"><i class="fa-regular fa-calendar"></i> 2026년 12월 5일 작성</p>
+  <p class="notice"><i class="fa-solid fa-circle-info"></i> 이 글은 공개 자료를 쉽게 풀어 쓴 해설문입니다. 직접 수행한 연구가 아니며 동료 심사를 받지 않았습니다.</p>
+</header>
+
+<main>
+  <section id="abstract" class="abstract">
+    <h2><i class="fa-solid fa-file-lines"></i> 초록</h2>
+    <p>2026년에 발표되거나 이루어진 과학 성과 가운데 세 가지를 정리한다. 첫째, 특정 RNA를 감지하면 세포의 DNA를 잘게 부수는 CRISPR-Cas12a2 연구이다. 둘째, 미국 식품의약국(FDA)이 승인한 mRNA 계절 독감 백신이다. 셋째, 아폴로 이후 처음으로 사람이 달 근처까지 다녀온 아르테미스 II 비행이다. 각 성과의 핵심 결과와 함께 아직 확인되지 않은 부분을 구분해 설명한다.</p>
+    <p class="keywords"><i class="fa-solid fa-tags"></i> 핵심어: CRISPR, Cas12a2, mRNA 백신, 상대 백신 효과, 아르테미스 II</p>
+  </section>
+
+  <section id="intro">
+    <h2><i class="fa-solid fa-compass"></i> 1. 서론</h2>
+    <p>과학 뉴스는 "암을 정복했다", "새 시대가 열렸다"처럼 크게 전해지기 쉽다. 그러나 실험실의 세포에서 확인한 결과와 수만 명이 참여한 임상시험 결과는 증거의 단계가 다르다. 이 글은 세 사례를 통해 <strong>무엇이 확인되었고 무엇이 남았는지</strong>를 살펴본다.</p>
+  </section>
+
+  <section id="crispr">
+    <h2><i class="fa-solid fa-dna"></i> 2. RNA를 읽고 세포를 제거하는 Cas12a2</h2>
+    <h3>2.1 원리</h3>
+    <p>널리 알려진 Cas9은 DNA의 정해진 자리를 자르는 "가위"에 비유된다. Cas12a2는 다르다. 목표 <strong>RNA</strong>를 알아보면 활성화되어 주변 DNA를 계속 자른다. 손상이 감당할 수 없이 쌓인 세포는 죽는다. 연구팀은 이를 "문서 파쇄기"에 비유했다.</p>
+
+    <figure>
+      <ol class="flow">
+        <li><i class="fa-solid fa-magnifying-glass"></i><b>인식</b><span>목표 RNA를 찾는다</span></li>
+        <li><i class="fa-solid fa-bolt"></i><b>활성화</b><span>Cas12a2가 켜진다</span></li>
+        <li><i class="fa-solid fa-scissors"></i><b>파쇄</b><span>DNA를 반복해 자른다</span></li>
+        <li><i class="fa-solid fa-circle-xmark"></i><b>제거</b><span>표적 세포가 죽는다</span></li>
+      </ol>
+      <figcaption>그림 1. Cas12a2 작동 과정의 개념도 (이해를 돕기 위해 단순화함)</figcaption>
+    </figure>
+
+    <h3>2.2 결과</h3>
+    <div class="table-wrap">
+      <table>
+        <caption>표 1. 대학 보도자료에 소개된 주요 결과 [2]</caption>
+        <thead><tr><th>실험 대상</th><th>표적</th><th>결과</th></tr></thead>
+        <tbody>
+          <tr><td>사람 폐암 세포 (배양)</td><td>KRAS 돌연변이</td><td>세포 증식 50% 감소. 정상 KRAS 세포는 영향 없음</td></tr>
+          <tr><td>HPV 감염 세포 (배양)</td><td>바이러스 RNA</td><td>증식 90% 넘게 감소</td></tr>
+          <tr><td>생쥐의 HPV 감염 종양</td><td>바이러스 RNA</td><td>종양 성장 둔화 (보도자료에 수치 없음)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>2.3 한계</h3>
+    <p class="caution"><i class="fa-solid fa-triangle-exclamation"></i> 대부분 배양 세포에서 얻은 개념 증명 단계의 결과이다. 필요한 조직까지 충분한 양을 전달하는 방법과 안전성은 동물 실험을 더 거쳐야 하며, 사람 치료에 쓸 수 있는 단계가 아니다. 일부 저자는 관련 특허나 기업 이해관계를 밝혔다. [1][2]</p>
+  </section>
+
+  <section id="vaccine">
+    <h2><i class="fa-solid fa-syringe"></i> 3. mRNA 계절 독감 백신의 승인</h2>
+    <p>2026년 8월 FDA는 모더나의 mRNA 독감 백신 mFLUSIVA(mRNA-1010)를 50세 이상 성인용으로 승인했다. 3상 시험(NCT06602024)에는 50세 이상 40,805명이 참여했고, 기존 표준용량 백신과 비교했다. [3][4]</p>
+
+    <figure class="chart">
+      <div class="bar-row"><span>mRNA-1010</span><div class="track"><div class="bar a" style="width:66.7%"></div></div><b>2.0%</b></div>
+      <div class="bar-row"><span>기존 표준용량</span><div class="track"><div class="bar b" style="width:93.3%"></div></div><b>2.8%</b></div>
+      <figcaption>그림 2. 검사로 확인된 독감 발생 비율 (막대 눈금 0~3%) [3]</figcaption>
+    </figure>
+
+    <p>상대 백신 효과는 <strong>26.6%</strong>(95% 신뢰구간 16.7~35.4%)였다. [3]</p>
+    <p class="caution"><i class="fa-solid fa-triangle-exclamation"></i> 26.6%는 "백신을 맞으면 26.6%만 예방된다"는 뜻이 아니라, <em>기존 백신을 맞은 집단보다</em> 발병이 그만큼 적었다는 뜻이다. 또한 미리 항목을 정해 수집한 이상반응은 mRNA 백신 쪽이 더 잦았다. 승인에는 시판 후 확인 연구가 조건으로 따랐고, 연령대별 근거와 승인 방식은 FDA 제품 설명서를 확인해야 한다.</p>
+  </section>
+
+  <section id="moon">
+    <h2><i class="fa-solid fa-rocket"></i> 4. 아르테미스 II: 다시 달로 간 사람들</h2>
+    <p>2026년 4월, 리드 와이즈먼, 빅터 글로버, 크리스티나 코크, 제러미 핸슨 네 사람이 오리온 우주선을 타고 약 10일 동안 달을 돌아왔다. 1972년 이후 첫 유인 달 비행이며 착륙은 하지 않았다. 지구에서 약 406,771 km까지 나아가 아폴로 13호의 거리 기록을 넘었고(보도에 따라 수치가 조금 다름), 4월 10일 태평양에 착수했다. [5]</p>
+
+    <figure class="wide">
+      <img src="images/earthset.jpg" alt="달 표면 너머로 초승달 모양의 지구가 지는 모습">
+      <figcaption>사진 1. 달 근접 비행 중 촬영한 "지구넘이" (2026년 4월 6일). 출처: NASA, art002e021007</figcaption>
+    </figure>
+
+    <div class="gallery">
+      <figure>
+        <img src="images/earth.jpg" alt="우주선 창 너머의 지구와 창밖을 보는 우주비행사의 옆모습" loading="lazy">
+        <figcaption>사진 2. 오리온 창에서 본 지구. 출처: NASA, art002e009007</figcaption>
+      </figure>
+      <figure>
+        <img src="images/moon.jpg" alt="우주선 창으로 달을 바라보는 우주비행사의 뒷모습" loading="lazy">
+        <figcaption>사진 3. 근접 비행 전날 바라본 달. 출처: NASA, art002e024097</figcaption>
+      </figure>
+    </div>
+
+    <p>이번 비행은 사람을 태운 상태에서 우주선의 성능을 점검하는 시험 비행의 성격이 크다. 식수와 추진제 계통의 밸브 문제, 화장실 고장 등도 보고되었다. [5]</p>
+  </section>
+
+  <section id="conclusion">
+    <h2><i class="fa-solid fa-flag-checkered"></i> 5. 결론</h2>
+    <p>세 사례는 서로 다른 단계에 있다. Cas12a2는 가능성을 보인 <strong>기초 연구</strong>, mRNA 독감 백신은 대규모 시험을 거쳐 <strong>사용 승인</strong>을 받은 기술, 아르테미스 II는 다음 탐사를 위한 <strong>시험 비행</strong>이다. 과학 소식을 읽을 때는 결과의 크기뿐 아니라 어느 단계의 증거인지를 함께 확인해야 한다.</p>
+  </section>
+
+  <section id="refs">
+    <h2><i class="fa-solid fa-book"></i> 참고문헌</h2>
+    <ol class="refs">
+      <li>Scholz, P. et al. (2026). RNA-triggered cell killing with CRISPR–Cas12a2. <i>Nature</i> 655, 230–239. <a href="https://doi.org/10.1038/s41586-026-10466-y" target="_blank" rel="noopener">doi:10.1038/s41586-026-10466-y <span class="fa-solid fa-arrow-up-right-from-square"></span></a></li>
+      <li>University of Utah Health (2026). <a href="https://healthcare.utah.edu/newsroom/news/2026/05/new-kind-of-crispr-could-treat-viral-infection-and-cancer-shredding-sick" target="_blank" rel="noopener">New kind of CRISPR could treat viral infection and cancer by shredding sick cells' DNA</a></li>
+      <li>AJMC (2026). <a href="https://www.ajmc.com/view/fda-approves-moderna-s-mrna-flu-vaccine-after-phase-3-success" target="_blank" rel="noopener">FDA approves Moderna's mRNA flu vaccine after phase 3 success</a></li>
+      <li>Roels, I. L. et al. (2026). <i>N Engl J Med</i> 394, 1803–1813. <a href="https://doi.org/10.1056/NEJMoa2516491" target="_blank" rel="noopener">doi:10.1056/NEJMoa2516491</a> (3번 기사가 인용한 서지 정보)</li>
+      <li>OPB / AP (2026). <a href="https://www.opb.org/article/2026/04/10/artemis-ii-astronauts-return-from-moon-with-a-splashdown-to-close-out-a-record-breaking-lunar-voyage" target="_blank" rel="noopener">Artemis II astronauts return from moon with a splashdown</a></li>
+    </ol>
+  </section>
+</main>
+
+<footer><i class="fa-solid fa-image"></i> 사진: NASA</footer>
+</body>
+</html>
